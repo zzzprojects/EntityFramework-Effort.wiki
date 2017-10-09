@@ -1,3 +1,3 @@
 Welcome to the effort wiki!
 
-[Download Library](NuGet Packages) 
+[NuGet Packages](https://github.com/tamasflamich/effort/wiki/NuGet-Packages)
